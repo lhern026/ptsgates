@@ -17,6 +17,9 @@ Keep its UK contact details, warranties and regional services separate from PTS.
 - Indoor video intercoms / 7Top: https://comelitgroupusa.com/products/intercom/
 - PAC access control: https://comelitgroupusa.com/products/access-control/
 - Resident app: https://comelitgroupusa.com/products/resident-app/
+- NEXT / ADVANCE CCTV ranges, recording and CCTV App: https://comelit-pac.co.uk/installer/products/video-surveillance/
+- Camera types and model-dependent lens / analytics options: https://comelit-pac.co.uk/wp-content/uploads/2025/05/CCTV-Guide-UK-May-Aug-2026.pdf
+- 3one6, 7TOP and emergency communication: https://comelit-pac.co.uk/installer/products/door-entry-systems/
 
 Descriptions are original summaries. Mobile access, virtual keys and gate
 opening are qualified by system compatibility. The page makes no authorized
@@ -31,5 +34,10 @@ Saved unmodified under `public/images/comelit/`:
 - `pac-readers.webp`: https://comelit-pac.co.uk/wp-content/uploads/2026/11/mt_w.webp
 - `ultra.webp`: https://comelitgroupusa.com/wp-content/uploads/2023/01/postiesternipaginauser_0000_Oggetto-vettoriale-avanzato.webp
 - `access-control.webp`: https://comelitgroupusa.com/wp-content/uploads/2023/03/pac-access-control.webp
+- `cctv-next.webp`: https://comelit-pac.co.uk/wp-content/uploads/2023/02/Next2.webp
+- `cctv-advance.webp`: https://comelit-pac.co.uk/wp-content/uploads/2023/02/Advance-6.webp
+- `7top-monitor.webp`: https://comelit-pac.co.uk/wp-content/uploads/2025/02/7top-sito-videocitofonia.webp
+- `emergency-panel.webp`: https://comelit-pac.co.uk/wp-content/uploads/2023/03/emergencyambientatoambientato.webp
+- `3one6-panel.webp`: https://comelit-pac.co.uk/wp-content/uploads/2023/01/pulsantiere-user_0000_Oggetto-vettoriale-avanzato.webp
 
 Photos illustrate manufacturer products, not completed PTS installations.
