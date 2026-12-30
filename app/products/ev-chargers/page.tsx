@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export const metadata = pageMetadata(
   "EV Chargers — Coming Soon",
-  "Explore upcoming ChargePoint EV charging options with PTS and ask about Get My Parking configurations for a connected parking and charging payment experience.",
+  "Explore upcoming ChargePoint EV charging options with PTS and ask about PTS Parking Solutions configurations for a connected parking and charging payment experience.",
   "/products/ev-chargers",
 );
 
@@ -23,15 +23,14 @@ export default function EVChargersPage() {
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">
             We’re preparing ChargePoint EV charging options for Parking Technical
-            Services customers. Ask our team about pairing charging with Get My
-            Parking to create a more convenient parking and payment experience
+            Services customers. Ask our team about pairing charging with PTS Parking Solutions to create a more convenient parking and payment experience
             for your property.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/contact-2" className="inline-flex items-center justify-center rounded-md bg-blue-600 px-6 py-3.5 font-semibold text-white transition-colors hover:bg-blue-700">
               Ask About EV Charging
             </Link>
-            <Link href="/products/get-my-parking" className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-6 py-3.5 font-semibold transition-colors hover:bg-slate-100">
+            <Link href="/products/pts-parking" className="inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-6 py-3.5 font-semibold transition-colors hover:bg-slate-100">
               Explore Parking Products
             </Link>
           </div>
@@ -69,14 +68,14 @@ export default function EVChargersPage() {
           <div className="flex flex-wrap items-center gap-x-8 gap-y-5">
             <Image src="/images/ev-chargers/chargepoint-logo.svg" width={158} height={30} alt="ChargePoint" className="h-auto w-[180px]" />
             <span className="text-sm font-medium text-slate-500">with</span>
-            <Link href="/products/get-my-parking" aria-label="Explore Get My Parking" className="rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
-              <Image src="/images/get-my-parking/logo-original.webp" width={681} height={230} alt="Get My Parking" className="h-auto w-[150px]" />
+            <Link href="/products/pts-parking" aria-label="Explore PTS Parking Solutions" className="rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-blue-600">
+              <Image src="https://i.imgur.com/CPqYkhH.png" width={240} height={104} alt="PTS Parking Solutions" className="h-auto w-[150px]" />
             </Link>
           </div>
           <p className="mt-8 text-xs font-semibold uppercase tracking-widest text-blue-700">A connected parking and charging experience</p>
           <h2 id="park-charge-heading" className="mt-3 max-w-3xl text-3xl font-bold tracking-tight sm:text-4xl">One visit. One convenient payment.</h2>
           <p className="mt-5 max-w-3xl text-lg leading-relaxed text-slate-600">
-            With a compatible Get My Parking EV configuration, customers can manage
+            With a compatible PTS Parking Solutions EV configuration, customers can manage
             their parking and charging sessions through one app and pay for both
             in a single online transaction. PTS can review ChargePoint equipment
             and integration requirements to help plan the right setup for your facility.

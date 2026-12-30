@@ -19,7 +19,7 @@ const navItems = [
     label: "Parking & EV",
     href: "/products",
     subitems: [
-      { label: "Get My Parking", href: "/products/get-my-parking" },
+      { label: "PTS Parking Solutions", href: "/products/pts-parking" },
       { label: "EV Chargers", href: "/products/ev-chargers", isDisabled: false },
     ],
   },
