@@ -12,7 +12,7 @@ const navItems = [
     href: "/accesscontrol",
     subitems: [
       { label: "Keri Systems", href: "/accesscontrol/kerisystems" },
-      { label: "Secura Key", href: "/accesscontrol/securekey" },
+      { label: "Comelit-PAC", href: "/accesscontrol/comelit-pac" },
     ],
   },
   {

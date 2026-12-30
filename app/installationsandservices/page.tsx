@@ -133,7 +133,8 @@ export default function PastInstallationsPage() {
   "Amano",
   "SysParc",
   "Parking Boxx",
-  "Keri Systems"
+  "Keri Systems",
+  "Comelit-PAC"
 ].map((brand) => (
                 <li
                   key={brand}

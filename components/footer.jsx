@@ -5,7 +5,7 @@ const solutions = [
   ["Get My Parking", "/products/get-my-parking"],
   ["EV Chargers", "/products/ev-chargers"],
   ["Keri Systems", "/accesscontrol/kerisystems"],
-  ["Secura Key", "/accesscontrol/securekey"],
+  ["Comelit-PAC", "/accesscontrol/comelit-pac"],
 ];
 
 export default function Footer() {

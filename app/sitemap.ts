@@ -7,7 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/about",
     "/installationsandservices",
     "/accesscontrol/kerisystems",
-    "/accesscontrol/securekey",
+    "/accesscontrol/comelit-pac",
     "/products/get-my-parking",
     "/products/ev-chargers",
     "/contact",
