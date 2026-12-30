@@ -4,6 +4,7 @@ const nextConfig = {
   reactStrictMode: true,
   async redirects() {
     return [
+      { source: "/products/get-my-parking", destination: "/products/pts-parking", permanent: true },
       {
         source: "/accesscontrol/securekey",
         destination: "/accesscontrol/comelit-pac",
@@ -11,7 +12,7 @@ const nextConfig = {
       },
       {
         source: "/products/scheidt-bachmann",
-        destination: "/products/get-my-parking",
+        destination: "/products/pts-parking",
         permanent: true,
       },
     ];
