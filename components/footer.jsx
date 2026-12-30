@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 
 const solutions = [
-  ["Get My Parking", "/products/get-my-parking"],
+  ["PTS Parking Solutions", "/products/pts-parking"],
   ["EV Chargers", "/products/ev-chargers"],
   ["Keri Systems", "/accesscontrol/kerisystems"],
   ["Comelit-PAC", "/accesscontrol/comelit-pac"],
