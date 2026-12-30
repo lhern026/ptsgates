@@ -3,8 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 
 export const metadata = pageMetadata(
-  "EV Chargers — Coming Soon",
-  "Explore upcoming ChargePoint EV charging options with PTS and ask about PTS Parking Solutions configurations for a connected parking and charging payment experience.",
+  "EV Chargers",
+  "Explore ChargePoint EV charging options with PTS and ask about PTS Parking Solutions configurations for a connected parking and charging payment experience.",
   "/products/ev-chargers",
 );
 
@@ -13,16 +13,12 @@ export default function EVChargersPage() {
     <div className="bg-slate-50 text-slate-900">
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-14 sm:py-20 lg:grid-cols-2 lg:gap-16 lg:py-24">
         <div>
-          <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-blue-200 bg-blue-50 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-blue-800">
-            <span className="h-2 w-2 rounded-full bg-blue-600" aria-hidden="true" />
-            Coming Soon
-          </p>
           <h1 className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
             Park. Charge.<br />
             <span className="text-blue-700">Pay together.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">
-            We’re preparing ChargePoint EV charging options for Parking Technical
+            Explore ChargePoint EV charging options for Parking Technical
             Services customers. Ask our team about pairing charging with PTS Parking Solutions to create a more convenient parking and payment experience
             for your property.
           </p>
@@ -38,7 +34,7 @@ export default function EVChargersPage() {
             <Image src="/images/ev-chargers/chargepoint-logo.svg" width={158} height={30} alt="ChargePoint" className="h-auto w-[180px]" priority />
           </div>
           <p className="mt-5 text-sm leading-relaxed text-slate-500">
-            Launch timing, charger models, and integration availability will be confirmed for each project.
+            Charger models and integration availability will be confirmed for each project.
           </p>
         </div>
 
