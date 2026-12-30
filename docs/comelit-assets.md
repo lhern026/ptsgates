@@ -44,5 +44,10 @@ Saved unmodified under `public/images/comelit/`:
 - `7top-monitor.webp`: https://comelit-pac.co.uk/wp-content/uploads/2025/02/7top-sito-videocitofonia.webp
 - `emergency-panel.webp`: https://comelit-pac.co.uk/wp-content/uploads/2023/03/emergencyambientatoambientato.webp
 - `3one6-panel.webp`: https://comelit-pac.co.uk/wp-content/uploads/2023/01/pulsantiere-user_0000_Oggetto-vettoriale-avanzato.webp
+- `3one6-touch-product.webp`: https://comelit-pac.co.uk/wp-content/uploads/2023/02/Products_Big_1_316_3453S-2.webp (1296 × 864 official front-facing render; replaces the lifestyle card photo)
+- `7top-product.png`: https://staticpro.comelitgroup.com/storage/2024/05/45314/conversions/7top-large.png (2000 × 2000 official TP6842 render, referenced by https://pro.comelitgroup.com/product/tp6842; replaces the lifestyle card photo)
+
+Product renders are stored unmodified and presented with contain sizing and
+limited CSS scaling of transparent margins; the hardware remains fully visible.
 
 Photos illustrate manufacturer products, not completed PTS installations.

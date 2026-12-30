@@ -45,9 +45,10 @@ const entryDevices = [
     category: "Outdoor entry panels",
     description: "Stainless-steel entry panels in two versions: Touch, with an 8-inch touchscreen, and Sense, with capacitive controls. The Touch version is pictured.",
     source: "https://comelit-pac.co.uk/installer/products/door-entry-systems/3one6/",
-    image: "3one6-panel.webp",
-    width: 1000,
-    height: 1000,
+    image: "3one6-touch-product.webp",
+    width: 1296,
+    height: 864,
+    productRender: true,
     alt: "Comelit 3one6 Touch entrance panel with an 8-inch touchscreen",
   },
   {
@@ -55,9 +56,10 @@ const entryDevices = [
     category: "ViP indoor monitor",
     description: "A 7-inch touchscreen monitor for Comelit ViP systems, with built-in Wi-Fi and a physical door-release button. See and speak with visitors from inside the property.",
     source: "https://comelit-pac.co.uk/installer/products/door-entry-systems/7top/",
-    image: "7top-monitor.webp",
-    width: 1616,
-    height: 1616,
+    image: "7top-product.png",
+    width: 2000,
+    height: 2000,
+    productRender: true,
     alt: "Comelit 7TOP indoor video monitor showing a visitor call",
   },
   {
@@ -93,7 +95,9 @@ const cctvRanges = [
 function EntryDeviceCard({ device }: { device: typeof entryDevices[number] }) {
   return (
     <article className="overflow-hidden border border-slate-200 bg-white">
-      <Image src={`/images/comelit/${device.image}`} alt={device.alt} width={device.width} height={device.height} sizes="(max-width: 767px) 100vw, 400px" className="aspect-square h-auto w-full object-cover" />
+      <div className="relative aspect-square overflow-hidden border-b border-slate-100 bg-slate-50">
+        <Image src={`/images/comelit/${device.image}`} alt={device.alt} fill quality={95} sizes="(max-width: 767px) 100vw, 500px" className={"productRender" in device ? "object-contain p-4 scale-[1.35]" : "object-cover"} />
+      </div>
       <div className="p-6">
         <p className="text-xs uppercase tracking-wider text-slate-500">{device.category}</p>
         <h3 className="mt-3 text-xl">{device.name}</h3>
