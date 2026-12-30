@@ -20,6 +20,11 @@ Keep its UK contact details, warranties and regional services separate from PTS.
 - NEXT / ADVANCE CCTV ranges, recording and CCTV App: https://comelit-pac.co.uk/installer/products/video-surveillance/
 - Camera types and model-dependent lens / analytics options: https://comelit-pac.co.uk/wp-content/uploads/2025/05/CCTV-Guide-UK-May-Aug-2026.pdf
 - 3one6, 7TOP and emergency communication: https://comelit-pac.co.uk/installer/products/door-entry-systems/
+- 3one6 verified details (Touch 8-inch display, Sense capacitive controls): https://comelit-pac.co.uk/installer/products/door-entry-systems/3one6/
+- 7TOP verified details (7-inch ViP monitor, Wi-Fi, mechanical door-release button): https://comelit-pac.co.uk/installer/products/door-entry-systems/7top/
+
+Both current card images match the corresponding official product pages.
+The 3one6 image specifically illustrates Touch, not Sense; this is stated in its card.
 
 Descriptions are original summaries. Mobile access, virtual keys and gate
 opening are qualified by system compatibility. The page makes no authorized

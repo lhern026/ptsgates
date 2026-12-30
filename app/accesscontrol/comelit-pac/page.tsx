@@ -41,18 +41,20 @@ const solutions = [
 
 const entryDevices = [
   {
-    name: "3one6 entry panels",
-    category: "Touch & Sense",
-    description: "A contemporary entry-panel range for visitor calling and building access, with Touch and Sense options to suit the entrance.",
+    name: "3one6 Touch & Sense",
+    category: "Outdoor entry panels",
+    description: "Stainless-steel entry panels in two versions: Touch, with an 8-inch touchscreen, and Sense, with capacitive controls. The Touch version is pictured.",
+    source: "https://comelit-pac.co.uk/installer/products/door-entry-systems/3one6/",
     image: "3one6-panel.webp",
     width: 1000,
     height: 1000,
-    alt: "Comelit 3one6 touchscreen entrance panel outside an apartment building",
+    alt: "Comelit 3one6 Touch entrance panel with an 8-inch touchscreen",
   },
   {
-    name: "7TOP video monitor",
-    category: "Indoor communication",
-    description: "A 7-inch touchscreen video door monitor for seeing and speaking with visitors from inside the property.",
+    name: "7TOP video door monitor",
+    category: "ViP indoor monitor",
+    description: "A 7-inch touchscreen monitor for Comelit ViP systems, with built-in Wi-Fi and a physical door-release button. See and speak with visitors from inside the property.",
+    source: "https://comelit-pac.co.uk/installer/products/door-entry-systems/7top/",
     image: "7top-monitor.webp",
     width: 1616,
     height: 1616,
@@ -96,6 +98,7 @@ function EntryDeviceCard({ device }: { device: typeof entryDevices[number] }) {
         <p className="text-xs uppercase tracking-wider text-slate-500">{device.category}</p>
         <h3 className="mt-3 text-xl">{device.name}</h3>
         <p className="mt-3 text-sm leading-7 text-slate-600">{device.description}</p>
+        {"source" in device && <a href={device.source} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-11 items-center gap-2 text-sm font-medium text-blue-700 underline underline-offset-4">Manufacturer details <span aria-hidden="true">↗</span><span className="sr-only"> for {device.name} (opens in a new tab)</span></a>}
       </div>
     </article>
   );
